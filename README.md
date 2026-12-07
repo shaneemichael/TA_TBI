@@ -2,7 +2,7 @@
  
 Does it matter how a search system handles the Indonesian clitic *-nya*? We compared five preprocessing strategies on sparse (BM25) and dense (BGE-M3) retrieval over MIRACL-id.
  
-**[Read the paper (PDF)](paper/main.pdf)**
+**[Read the paper (PDF)](paper.pdf)**
  
 ## Results
  
